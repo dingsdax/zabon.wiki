@@ -1,4 +1,4 @@
-courtesy of [foxmerald]([https://github.com/foxmerald)
+courtesy of [foxmerald](https://github.com/foxmerald)
 
 Get yourself a nice white or pink fleshed pomelo and a sharp knife.
 Be sure to wash it well before getting started.
