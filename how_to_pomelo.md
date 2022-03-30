@@ -4,7 +4,7 @@ courtesy of [foxmerald]([https://github.com/foxmerald)
 
 Get yourself a nice white or pink fleshed pomelo and a sharp knife.
 Be sure to wash it well before getting started.
-![Pomelo1]('assets/pomelo1.jpeg')
+![Pomelo1]('./assets/pomelo1.jpeg')
 
 First, cut off the top. Try not to cut into the flesh if possible.
 ![Pomelo2]('assets/pomelo2.jpeg')
