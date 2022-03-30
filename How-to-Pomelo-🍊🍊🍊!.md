@@ -1,5 +1,3 @@
-# How to Pomelo!
-
 courtesy of [foxmerald]([https://github.com/foxmerald)
 
 Get yourself a nice white or pink fleshed pomelo and a sharp knife.
